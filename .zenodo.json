@@ -1,0 +1,49 @@
+{
+  "title": "Beyond PSNR: code, manifests and results",
+  "description": "Code (nine Google Colab notebooks), sampling manifests with logged degradation parameters, and per-image results for the paper 'Beyond PSNR: Task Utility and Forensic Trust of Image Restoration in Surveillance Imagery' (Computers, Materials & Continua, manuscript CMC-2026-084949). The benchmark compares four real-world super-resolution restorers with bicubic interpolation on natively and synthetically degraded faces and licence plates, and scores every output for image quality, downstream utility and forensic trust. No dataset images are included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Tahseen, Aisha",
+      "affiliation": "Institute of Computer Science, Shah Abdul Latif University, Khairpur, Pakistan"
+    },
+    {
+      "name": "Shaikh, Riaz Ahmed",
+      "affiliation": "Institute of Computer Science, Shah Abdul Latif University, Khairpur, Pakistan"
+    },
+    {
+      "name": "Shaikh, Hidayatullah",
+      "affiliation": "Institute of Computer Science, Shah Abdul Latif University, Khairpur, Pakistan"
+    },
+    {
+      "name": "Hassan, Taimoor",
+      "affiliation": "Department of Software Engineering, University of Central Punjab, Lahore, Pakistan"
+    },
+    {
+      "name": "Ali, Muhammad Nadeem",
+      "affiliation": "Department of Software and Communications Engineering, Hongik University, Sejong, South Korea"
+    },
+    {
+      "name": "Kim, Byung-Seo",
+      "affiliation": "Department of Software and Communications Engineering, Hongik University, Sejong, South Korea"
+    }
+  ],
+  "keywords": [
+    "image restoration",
+    "super-resolution",
+    "face recognition",
+    "licence plate recognition",
+    "image quality assessment",
+    "media forensics",
+    "benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.32604/cmc.2026.084949",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

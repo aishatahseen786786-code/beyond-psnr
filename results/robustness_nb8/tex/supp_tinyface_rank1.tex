@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{TinyFace rank-1 (\\%) for five face recognisers}
+\label{tab:supp_tinyface_rank1}
+\footnotesize
+\resizebox{\columnwidth}{!}{\%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & ArcFace R50 & ArcFace R100 & MobileFaceNet & FaceNet \\
+\midrule
+Bicubic & 54.0 & 45.3 & 48.7 & 40.7 \\
+Real-ESRGAN & 42.7$\downarrow$ & 39.0 & 41.0$\downarrow$ & 47.0 \\
+SwinIR-M & 40.3$\downarrow$ & 39.0 & 40.7$\downarrow$ & 42.0 \\
+MambaIR & 41.3$\downarrow$ & 39.0$\downarrow$ & 42.3$\downarrow$ & 46.7 \\
+ResShift v3 & 41.3$\downarrow$ & 39.7 & 40.7$\downarrow$ & 52.3$\uparrow$ \\
+Lanczos & 53.0 & 45.0 & 49.0 & 38.7 \\
+Bicubic+USM & 52.7 & 46.0 & 46.7 & 36.0 \\
+NLM+USM & 48.3$\downarrow$ & 41.3 & 45.3 & 42.3 \\
+\bottomrule
+\end{tabular}}
+\end{table}

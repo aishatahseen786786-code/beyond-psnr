@@ -1,0 +1,14 @@
+{
+  "ufpr_build": "ok (0.0 min)",
+  "ufpr_restore": "ok (0.0 min)",
+  "classical": "ok (0.0 min)",
+  "faces": "ok (0.8 min)",
+  "ocr": "ok (0.0 min)",
+  "iqa": "ok (0.0 min)",
+  "univfd": "ok (0.0 min)",
+  "paddle": "ok (0.0 min)",
+  "analysis": "ok (0.9 min)",
+  "analysis_agreement": "ok (0.1 min)",
+  "figures": "ok (0.3 min)",
+  "report": "ok (0.1 min)"
+}

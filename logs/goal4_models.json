@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "mode": "full",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "vram_gb": 42.4,
+    "torch": "2.11.0+cu130",
+    "python": "3.13.15",
+    "seed": 2026,
+    "mambair_arch_sha256": "a00d654b83c7",
+    "resshift_commit": "bb03b7d21614",
+    "scan_backend": "triton",
+    "scan_max_rel_err": 1.0666332883602081e-07
+  },
+  "models": {
+    "bicubic": {
+      "family": "Baseline",
+      "checkpoint": "\u2014",
+      "params_m": 0.0,
+      "load_s": 0.0,
+      "extra": {}
+    },
+    "realesrgan": {
+      "family": "GAN",
+      "checkpoint": "RealESRGAN_x4plus.pth",
+      "params_m": 16.7,
+      "load_s": 5.4,
+      "extra": {
+        "arch": "ESRGAN"
+      }
+    },
+    "swinir": {
+      "family": "Transformer",
+      "checkpoint": "003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth",
+      "params_m": 11.72,
+      "load_s": 0.4,
+      "extra": {
+        "arch": "SwinIR"
+      }
+    },
+    "mambair": {
+      "family": "State-space",
+      "checkpoint": "MambaIR_real.pth",
+      "params_m": 20.57,
+      "load_s": 3.4,
+      "extra": {
+        "cfg": {
+          "upscale": 4,
+          "in_chans": 3,
+          "img_size": 64,
+          "img_range": 1.0,
+          "embed_dim": 180,
+          "depths": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "d_state": 16,
+          "mlp_ratio": 2.0,
+          "upsampler": "pixelshuffle",
+          "resi_connection": "1conv"
+        },
+        "scan_backend": "triton",
+        "weights_key": "params_ema"
+      }
+    },
+    "resshift": {
+      "family": "Diffusion",
+      "checkpoint": "resshift_realsrx4_s4_v3.pth",
+      "params_m": 173.92,
+      "load_s": 4.2,
+      "extra": {
+        "steps": 4
+      }
+    }
+  },
+  "weights": [
+    {
+      "method": "realesrgan",
+      "file": "RealESRGAN_x4plus.pth",
+      "mb": 67.0,
+      "sha256": "4fa0d38905f7",
+      "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth"
+    },
+    {
+      "method": "swinir",
+      "file": "003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth",
+      "mb": 67.1,
+      "sha256": "b9afb61e65e0",
+      "url": "https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth"
+    },
+    {
+      "method": "mambair",
+      "file": "MambaIR_real.pth",
+      "mb": 165.3,
+      "sha256": "a62ce36d4779",
+      "url": "https://huggingface.co/cguoh/MambaIR/resolve/main/MambaIRv1_ckpt/MambaIR_real.pth"
+    },
+    {
+      "method": "resshift",
+      "file": "resshift_realsrx4_s4_v3.pth",
+      "mb": 477.9,
+      "sha256": "878da888bbbe",
+      "url": "https://github.com/zsyOAOA/ResShift/releases/download/v2.0/resshift_realsrx4_s4_v3.pth"
+    },
+    {
+      "method": "resshift",
+      "file": "autoencoder_vq_f4.pth",
+      "mb": 221.4,
+      "sha256": "e967eaa2c380",
+      "url": "https://github.com/zsyOAOA/ResShift/releases/download/v2.0/autoencoder_vq_f4.pth"
+    }
+  ]
+}

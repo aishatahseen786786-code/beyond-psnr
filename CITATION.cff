@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this archive."
+title: "Beyond PSNR: code, manifests and results"
+abstract: "Code, sampling manifests and per-image results for the paper 'Beyond PSNR: Task Utility and Forensic Trust of Image Restoration in Surveillance Imagery'."
+type: software
+authors:
+  - family-names: "Tahseen"
+    given-names: "Aisha"
+    affiliation: "Institute of Computer Science, Shah Abdul Latif University, Khairpur, Pakistan"
+  - family-names: "Shaikh"
+    given-names: "Riaz Ahmed"
+    affiliation: "Institute of Computer Science, Shah Abdul Latif University, Khairpur, Pakistan"
+  - family-names: "Shaikh"
+    given-names: "Hidayatullah"
+    affiliation: "Institute of Computer Science, Shah Abdul Latif University, Khairpur, Pakistan"
+  - family-names: "Hassan"
+    given-names: "Taimoor"
+    affiliation: "Department of Software Engineering, University of Central Punjab, Lahore, Pakistan"
+  - family-names: "Ali"
+    given-names: "Muhammad Nadeem"
+    affiliation: "Department of Software and Communications Engineering, Hongik University, Sejong, South Korea"
+  - family-names: "Kim"
+    given-names: "Byung-Seo"
+    affiliation: "Department of Software and Communications Engineering, Hongik University, Sejong, South Korea"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+keywords:
+  - image restoration
+  - super-resolution
+  - face recognition
+  - license plate recognition
+  - image quality assessment
+  - media forensics
+preferred-citation:
+  type: article
+  title: "Beyond PSNR: Task Utility and Forensic Trust of Image Restoration in Surveillance Imagery"
+  journal: "Computers, Materials & Continua"
+  year: 2026
+  doi: "10.32604/cmc.2026.084949"
+  authors:
+    - family-names: "Tahseen"
+      given-names: "Aisha"
+    - family-names: "Shaikh"
+      given-names: "Riaz Ahmed"
+    - family-names: "Shaikh"
+      given-names: "Hidayatullah"
+    - family-names: "Hassan"
+      given-names: "Taimoor"
+    - family-names: "Ali"
+      given-names: "Muhammad Nadeem"
+    - family-names: "Kim"
+      given-names: "Byung-Seo"

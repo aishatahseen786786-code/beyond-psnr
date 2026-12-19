@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+# datasets and restored images are not part of the repository
+raw_downloads/
+outputs/
+models/
+*.zip

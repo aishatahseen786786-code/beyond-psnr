@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{LFW verification accuracy (\\%) for five face recognisers}
+\label{tab:supp_lfw_verif}
+\footnotesize
+\resizebox{\columnwidth}{!}{\%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & ArcFace R50 & ArcFace R100 & MobileFaceNet & FaceNet \\
+\midrule
+Bicubic & 95.8 & 94.6 & 90.2 & 75.0 \\
+Real-ESRGAN & 84.2$\downarrow$ & 86.8$\downarrow$ & 83.4$\downarrow$ & 81.6$\uparrow$ \\
+SwinIR-M & 88.2$\downarrow$ & 87.0$\downarrow$ & 86.4 & 79.6 \\
+MambaIR & 87.4$\downarrow$ & 88.8$\downarrow$ & 86.4 & 82.4$\uparrow$ \\
+ResShift v3 & 88.2$\downarrow$ & 88.2$\downarrow$ & 85.4$\downarrow$ & 86.0$\uparrow$ \\
+Lanczos & 93.8$\downarrow$ & 94.8 & 87.2$\downarrow$ & 74.6 \\
+Bicubic+USM & 95.2 & 94.6 & 88.2 & 73.2 \\
+NLM+USM & 93.0 & 93.2 & 90.2 & 74.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

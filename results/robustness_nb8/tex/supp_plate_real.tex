@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Character accuracy (\\%) on CCPD-real for four readers}
+\label{tab:supp_plate_real}
+\footnotesize
+\resizebox{\columnwidth}{!}{\%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & EasyOCR & TrOCR & PaddleOCR-S & PaddleOCR-M \\
+\midrule
+Bicubic & 25.0 & 52.6 & 80.1 & 64.6 \\
+Real-ESRGAN & 44.0$\uparrow$ & 62.0$\uparrow$ & 70.9$\downarrow$ & 64.5 \\
+SwinIR-M & 39.1$\uparrow$ & 55.1 & 69.2$\downarrow$ & 63.0 \\
+MambaIR & 54.8$\uparrow$ & 69.5$\uparrow$ & 77.9$\downarrow$ & 70.9$\uparrow$ \\
+ResShift v3 & 41.2$\uparrow$ & 63.8$\uparrow$ & 75.7$\downarrow$ & 67.0$\uparrow$ \\
+Lanczos & 24.8 & 52.8 & 80.4 & 64.0 \\
+Bicubic+USM & 20.8$\downarrow$ & 53.1 & 79.2$\downarrow$ & 62.4$\downarrow$ \\
+NLM+USM & 32.0$\uparrow$ & 55.0$\uparrow$ & 78.8$\downarrow$ & 65.2 \\
+\bottomrule
+\end{tabular}}
+\end{table}

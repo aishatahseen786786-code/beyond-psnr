@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Character accuracy (\\%) on UFPR-real for four readers}
+\label{tab:supp_plate_ufpr_real}
+\footnotesize
+\resizebox{\columnwidth}{!}{\%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & EasyOCR & TrOCR & PaddleOCR-S & PaddleOCR-M \\
+\midrule
+Bicubic & 76.0 & 95.5 & 95.8 & 92.8 \\
+Real-ESRGAN & 74.6 & 92.0$\downarrow$ & 91.6$\downarrow$ & 88.1$\downarrow$ \\
+SwinIR-M & 68.9$\downarrow$ & 92.1$\downarrow$ & 92.0$\downarrow$ & 88.7$\downarrow$ \\
+MambaIR & 74.0 & 94.9 & 93.9$\downarrow$ & 91.6$\downarrow$ \\
+ResShift v3 & 70.2$\downarrow$ & 94.8 & 94.1$\downarrow$ & 91.2$\downarrow$ \\
+Lanczos & 76.0 & 95.7 & 95.0$\downarrow$ & 92.3$\downarrow$ \\
+Bicubic+USM & 75.2 & 95.3 & 95.8 & 92.5 \\
+NLM+USM & 73.7 & 95.0 & 95.6 & 92.3 \\
+\bottomrule
+\end{tabular}}
+\end{table}

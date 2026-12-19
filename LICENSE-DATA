@@ -1,0 +1,7 @@
+The files in data/manifests/, results/ and reports/ are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+They contain sampling lists, degradation parameters and evaluation results only.
+No images from TinyFace, LFW, CCPD or UFPR-ALPR are included; those datasets
+remain under their own licences and must be obtained from their original sources.

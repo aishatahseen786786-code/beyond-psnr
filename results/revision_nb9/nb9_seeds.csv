@@ -1,0 +1,15 @@
+task,metric,mean,sd,range
+adaface_ir101 | LFW (blind alignment),verification,0.8693333333333334,0.009865765724632504,0.018000000000000016
+adaface_ir101 | LFW (clean landmarks),verification,0.8773333333333334,0.025482019804821877,0.04600000000000004
+arcface_r50 | LFW (blind alignment),verification,0.8453333333333334,0.009451631252505225,0.018000000000000016
+arcface_r50 | LFW (clean landmarks),verification,0.876,0.006000000000000005,0.01200000000000001
+arcface_r50 | LFW,per-image SD of identity similarity,0.043735647859162535,,
+adaface_ir101 | LFW,per-image SD of identity similarity,0.04324718103674679,,
+easyocr | plate_real,char. accuracy,0.4046666666666667,0.017925772879665004,0.03199999999999997
+easyocr | plate_syn,char. accuracy,0.6642222222222222,0.00500370233297676,0.010000000000000009
+paddle_server | plate_real,char. accuracy,0.7551111111111112,0.005047918529600171,0.009333333333333194
+paddle_server | plate_syn,char. accuracy,0.8966666666666666,0.004484541349024538,0.0086666666666666
+easyocr | plate_real,share of plates read differently across seeds,0.886,,
+easyocr | plate_syn,share of plates read differently across seeds,0.79,,
+paddle_server | plate_real,share of plates read differently across seeds,0.664,,
+paddle_server | plate_syn,share of plates read differently across seeds,0.346,,

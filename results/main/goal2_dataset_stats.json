@@ -1,0 +1,105 @@
+{
+  "seed": 2026,
+  "scale": 4,
+  "degradation": {
+    "blur_sigma": [
+      0.5,
+      2.0
+    ],
+    "noise_sigma": [
+      5.0,
+      25.0
+    ],
+    "jpeg_q": [
+      30,
+      70
+    ]
+  },
+  "plate": {
+    "margin_x": 0.1,
+    "margin_y": 0.15,
+    "min_w_syn": 140,
+    "max_w_real": 120
+  },
+  "sample_sizes": {
+    "tinyface_probes": 300,
+    "tinyface_distractors": 1000,
+    "lfw_pairs_same": 250,
+    "lfw_pairs_diff": 250,
+    "plate_real_blur": 250,
+    "plate_real_fn": 250,
+    "plate_syn": 500
+  },
+  "subsets": {
+    "face_real": {
+      "images": 2063,
+      "zip_mb": 3.7,
+      "missing_files": 0,
+      "lr_w_median": 26,
+      "lr_h_median": 32,
+      "lr_w_range": [
+        4,
+        44
+      ],
+      "by_role": {
+        "distractor": 1000,
+        "gallery": 763,
+        "probe": 300
+      },
+      "identities": 276
+    },
+    "face_syn": {
+      "images": 963,
+      "zip_mb": 100.8,
+      "missing_files": 0,
+      "lr_w_median": 62,
+      "lr_h_median": 62,
+      "lr_w_range": [
+        62,
+        62
+      ],
+      "hr_size_median": [
+        248,
+        248
+      ],
+      "pairs": {
+        "total": 500,
+        "same": 250,
+        "different": 250
+      }
+    },
+    "plate_real": {
+      "images": 500,
+      "zip_mb": 6.1,
+      "missing_files": 0,
+      "lr_w_median": 125,
+      "lr_h_median": 56,
+      "lr_w_range": [
+        80,
+        144
+      ],
+      "by_source": {
+        "ccpd_blur": 250,
+        "ccpd_fn": 250
+      }
+    },
+    "plate_syn": {
+      "images": 500,
+      "zip_mb": 34.4,
+      "missing_files": 0,
+      "lr_w_median": 76,
+      "lr_h_median": 30,
+      "lr_w_range": [
+        42,
+        180
+      ],
+      "hr_size_median": [
+        304,
+        120
+      ],
+      "by_source": {
+        "ccpd_base": 500
+      }
+    }
+  }
+}

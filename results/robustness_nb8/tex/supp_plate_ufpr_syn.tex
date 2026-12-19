@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Character accuracy (\\%) on UFPR-syn for four readers}
+\label{tab:supp_plate_ufpr_syn}
+\footnotesize
+\resizebox{\columnwidth}{!}{\%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & EasyOCR & TrOCR & PaddleOCR-S & PaddleOCR-M \\
+\midrule
+Bicubic & 6.3 & 31.0 & 21.4 & 24.3 \\
+Real-ESRGAN & 6.6 & 16.7$\downarrow$ & 12.0$\downarrow$ & 12.4$\downarrow$ \\
+SwinIR-M & 3.6$\downarrow$ & 13.8$\downarrow$ & 5.9$\downarrow$ & 8.0$\downarrow$ \\
+MambaIR & 14.7$\uparrow$ & 22.6$\downarrow$ & 16.8$\downarrow$ & 18.4$\downarrow$ \\
+ResShift v3 & 10.9$\uparrow$ & 22.0$\downarrow$ & 16.5$\downarrow$ & 16.8$\downarrow$ \\
+Lanczos & 6.0 & 30.5 & 20.0 & 22.6 \\
+Bicubic+USM & 6.4 & 28.4$\downarrow$ & 19.0$\downarrow$ & 20.6$\downarrow$ \\
+NLM+USM & 6.6 & 28.1$\downarrow$ & 19.5 & 21.0$\downarrow$ \\
+Clean HR & 72.7 & 96.1 & 97.0 & 93.3 \\
+\bottomrule
+\end{tabular}}
+\end{table}
