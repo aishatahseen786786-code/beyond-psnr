@@ -1,0 +1,63 @@
+subset,method,label,reference,hash,n,mean_bits,median_bits,match_rate,sha256_identical
+face_real,realesrgan,Real-ESRGAN,Bicubic,phash,2063,5.891420261754726,4.0,0.8613669413475521,0.0
+face_real,realesrgan,Real-ESRGAN,Bicubic,dhash,2063,5.651478429471643,4.0,0.8540959767329133,0.0
+face_real,swinir,SwinIR-M (GAN),Bicubic,phash,2063,6.101793504604944,4.0,0.8540959767329133,0.0
+face_real,swinir,SwinIR-M (GAN),Bicubic,dhash,2063,6.217159476490548,4.0,0.8114396509936985,0.0
+face_real,mambair,MambaIR (real),Bicubic,phash,2063,6.316044595249636,4.0,0.8230731943771207,0.0
+face_real,mambair,MambaIR (real),Bicubic,dhash,2063,6.894328647600582,4.0,0.7697527872031023,0.0
+face_real,resshift,ResShift v3,Bicubic,phash,2063,4.55550169655841,2.0,0.8822103732428502,0.0
+face_real,resshift,ResShift v3,Bicubic,dhash,2063,4.481822588463403,3.0,0.887542413960252,0.0
+face_real,realesrgan_ftid,Real-ESRGAN FT + identity loss,Bicubic,phash,2063,4.637905962190984,2.0,0.8759088705768299,0.0
+face_real,realesrgan_ftid,Real-ESRGAN FT + identity loss,Bicubic,dhash,2063,3.907901114881241,3.0,0.9166262724188076,0.0
+face_syn,realesrgan,Real-ESRGAN,Bicubic,phash,963,1.9626168224299065,2.0,1.0,0.0
+face_syn,realesrgan,Real-ESRGAN,Bicubic,dhash,963,2.616822429906542,2.0,0.9989615784008308,0.0
+face_syn,swinir,SwinIR-M (GAN),Bicubic,phash,963,1.9065420560747663,2.0,1.0,0.0
+face_syn,swinir,SwinIR-M (GAN),Bicubic,dhash,963,2.2938733125649016,2.0,0.9989615784008308,0.0
+face_syn,mambair,MambaIR (real),Bicubic,phash,963,1.5659397715472483,2.0,1.0,0.0
+face_syn,mambair,MambaIR (real),Bicubic,dhash,963,1.967808930425753,2.0,0.9989615784008308,0.0
+face_syn,resshift,ResShift v3,Bicubic,phash,963,1.1921079958463137,2.0,1.0,0.0
+face_syn,resshift,ResShift v3,Bicubic,dhash,963,1.6656282450674975,1.0,1.0,0.0
+face_syn,realesrgan_ftid,Real-ESRGAN FT + identity loss,Bicubic,phash,963,0.9532710280373832,0.0,1.0,0.0
+face_syn,realesrgan_ftid,Real-ESRGAN FT + identity loss,Bicubic,dhash,963,1.304257528556594,1.0,1.0,0.0
+face_syn,hr,Clean HR,Bicubic,phash,963,1.2087227414330217,2.0,1.0,0.0
+face_syn,hr,Clean HR,Bicubic,dhash,963,1.8348909657320873,2.0,0.9989615784008308,0.0
+face_syn,bicubic,Bicubic,Clean HR,phash,963,1.2087227414330217,2.0,1.0,0.0
+face_syn,bicubic,Bicubic,Clean HR,dhash,963,1.8348909657320873,2.0,0.9989615784008308,0.0
+face_syn,realesrgan,Real-ESRGAN,Clean HR,phash,963,2.1516095534787123,2.0,1.0,0.0
+face_syn,realesrgan,Real-ESRGAN,Clean HR,dhash,963,2.6427829698857734,2.0,1.0,0.0
+face_syn,swinir,SwinIR-M (GAN),Clean HR,phash,963,2.097611630321911,2.0,1.0,0.0
+face_syn,swinir,SwinIR-M (GAN),Clean HR,dhash,963,2.4485981308411215,2.0,0.9989615784008308,0.0
+face_syn,mambair,MambaIR (real),Clean HR,phash,963,1.7487019730010385,2.0,1.0,0.0
+face_syn,mambair,MambaIR (real),Clean HR,dhash,963,2.1412253374870196,2.0,0.9989615784008308,0.0
+face_syn,resshift,ResShift v3,Clean HR,phash,963,1.5181723779854621,2.0,1.0,0.0
+face_syn,resshift,ResShift v3,Clean HR,dhash,963,2.0384215991692627,2.0,1.0,0.0
+face_syn,realesrgan_ftid,Real-ESRGAN FT + identity loss,Clean HR,phash,963,1.3167185877466252,2.0,1.0,0.0
+face_syn,realesrgan_ftid,Real-ESRGAN FT + identity loss,Clean HR,dhash,963,1.7559709241952233,2.0,1.0,0.0
+plate_real,realesrgan,Real-ESRGAN,Bicubic,phash,500,4.58,4.0,0.966,0.0
+plate_real,realesrgan,Real-ESRGAN,Bicubic,dhash,500,6.388,6.0,0.88,0.0
+plate_real,swinir,SwinIR-M (GAN),Bicubic,phash,500,4.724,4.0,0.972,0.0
+plate_real,swinir,SwinIR-M (GAN),Bicubic,dhash,500,6.112,6.0,0.894,0.0
+plate_real,mambair,MambaIR (real),Bicubic,phash,500,3.668,4.0,0.994,0.0
+plate_real,mambair,MambaIR (real),Bicubic,dhash,500,4.856,5.0,0.978,0.0
+plate_real,resshift,ResShift v3,Bicubic,phash,500,2.4,2.0,1.0,0.0
+plate_real,resshift,ResShift v3,Bicubic,dhash,500,3.272,3.0,0.996,0.0
+plate_syn,realesrgan,Real-ESRGAN,Bicubic,phash,500,3.888,4.0,0.996,0.0
+plate_syn,realesrgan,Real-ESRGAN,Bicubic,dhash,500,4.816,4.0,0.96,0.0
+plate_syn,swinir,SwinIR-M (GAN),Bicubic,phash,500,3.836,4.0,0.992,0.0
+plate_syn,swinir,SwinIR-M (GAN),Bicubic,dhash,500,4.566,4.0,0.97,0.0
+plate_syn,mambair,MambaIR (real),Bicubic,phash,500,3.428,4.0,0.992,0.0
+plate_syn,mambair,MambaIR (real),Bicubic,dhash,500,4.314,4.0,0.966,0.0
+plate_syn,resshift,ResShift v3,Bicubic,phash,500,2.708,2.0,1.0,0.0
+plate_syn,resshift,ResShift v3,Bicubic,dhash,500,3.188,3.0,1.0,0.0
+plate_syn,hr,Clean HR,Bicubic,phash,500,3.016,2.0,0.998,0.0
+plate_syn,hr,Clean HR,Bicubic,dhash,500,3.828,3.0,0.972,0.0
+plate_syn,bicubic,Bicubic,Clean HR,phash,500,3.016,2.0,0.998,0.0
+plate_syn,bicubic,Bicubic,Clean HR,dhash,500,3.828,3.0,0.972,0.0
+plate_syn,realesrgan,Real-ESRGAN,Clean HR,phash,500,4.14,4.0,0.984,0.0
+plate_syn,realesrgan,Real-ESRGAN,Clean HR,dhash,500,4.936,5.0,0.956,0.0
+plate_syn,swinir,SwinIR-M (GAN),Clean HR,phash,500,4.304,4.0,0.98,0.0
+plate_syn,swinir,SwinIR-M (GAN),Clean HR,dhash,500,4.95,4.0,0.946,0.0
+plate_syn,mambair,MambaIR (real),Clean HR,phash,500,3.752,4.0,0.986,0.0
+plate_syn,mambair,MambaIR (real),Clean HR,dhash,500,4.522,4.0,0.958,0.0
+plate_syn,resshift,ResShift v3,Clean HR,phash,500,3.448,4.0,0.992,0.0
+plate_syn,resshift,ResShift v3,Clean HR,dhash,500,4.46,4.0,0.966,0.0

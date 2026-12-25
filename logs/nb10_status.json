@@ -1,0 +1,18 @@
+{
+  "tight": "switched off",
+  "versions": "ok (3.0 min)",
+  "train_ftl1": "ok (19.0 min)",
+  "train_ftid": "ok (24.3 min)",
+  "restore10": "ok (5.8 min)",
+  "faces10": "ok (10.3 min)",
+  "fake10": "ok (1.4 min)",
+  "iqa10": "ok (6.6 min)",
+  "tables_ft": "ok (1.6 min)",
+  "calib": "ok (0.0 min)",
+  "gate": "ok (0.2 min)",
+  "phash": "ok (3.2 min)",
+  "power": "ok (0.0 min)",
+  "goal12": "ok (0.0 min)",
+  "complete": true,
+  "last_session_end": "2026-12-25 17:35:24"
+}

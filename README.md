@@ -20,13 +20,16 @@ Everything in the paper can be reproduced from this repository and the public da
 ## Repository layout
 
 ```
-notebooks/            Nine Google Colab notebooks (NB1–NB9), run in order
+notebooks/            Ten Google Colab notebooks (NB1–NB10), run in order
 data/manifests/       Which images were sampled, and the logged degradation parameters
 results/main/         Per-image and summary results of the main study (NB2–NB7)
 results/robustness_nb8/   Robustness study: 4 face recognisers, 4 OCR readers, classical DIP, 10 metrics, UFPR
 results/revision_nb9/     Revision study: AdaFace, GFPGAN/CodeFormer, second checkpoints, seeds,
                           4 fake detectors, resolution/alignment controls, threshold calibration
-reports/              Run reports written by the notebooks (goal2.md … goal11.md)
+results/revision_nb10/    Second revision: task-aware (identity-loss) restorer and control, detectors
+                          calibrated on restored images, gate transfer, hashes, statistical power
+analysis/             Two small scripts: plates matched on width and height; chance match rate of hashes
+reports/              Run reports written by the notebooks (goal2.md … goal12.md)
 logs/                 Model versions and run status files
 ```
 
@@ -43,6 +46,7 @@ logs/                 Model versions and run status files
 | `NB7_ocr_compare.ipynb` | PaddleOCR (PP-OCRv5) re-read and cross-reader decomposition of plate errors | CPU/GPU |
 | `NB8_robustness.ipynb` | Robustness study: ArcFace R100, MobileFaceNet, FaceNet; TrOCR, PaddleOCR mobile/server; Lanczos, Bicubic+USM, NLM+USM; DISTS, TOPIQ, MANIQA, LIQE; UFPR-ALPR | GPU |
 | `NB9_revision.ipynb` | Revision experiments: AdaFace IR-101, GFPGAN v1.4, CodeFormer (w = 0.5 / 0.9), Real-ESRNet, SwinIR-L, SwinIR-M (L1), MambaIR (bicubic), ResShift v2 (15 steps) and 3 seeds, NPR + 2 Hugging Face fake detectors, LFW-tight (32×32, no alignment), blind alignment, per-restorer thresholds | GPU (one T4 is enough; resumable) |
+| `NB10_round2.ipynb` | Second revision: Real-ESRGAN fine-tuned with an identity loss and an L1-only control (training identities disjoint from the test set, see `data/manifests/nb10_train_pool.json`), fake detectors calibrated on restored authentic images, gate transfer between domains, SHA-256 / pHash / dHash test, statistical power, runtime fallback checks | GPU (1.3 h on an A100; resumable) |
 
 Notebook outputs were cleared to keep the repository small; the numbers they print are in `reports/`
 and `results/`.
@@ -53,7 +57,7 @@ and `results/`.
 2. The notebooks keep all data under one folder, by default
    `MyDrive/research_aisha/` on Google Drive. To use another location, set the environment variable
    `RA_ROOT` before running, e.g. `os.environ['RA_ROOT'] = '/content/drive/MyDrive/my_folder'`.
-3. Run NB1 → NB9 in order. Each notebook installs its own packages, downloads the official model
+3. Run NB1 → NB10 in order. Each notebook installs its own packages, downloads the official model
    weights, and is resumable: if the session disconnects, run it again and it continues where it stopped.
 4. Every sampled image, every degradation parameter and every random seed is recorded in
    `data/manifests/`, so the same inputs are produced on every run.
@@ -61,6 +65,16 @@ and `results/`.
 Main software versions: Python 3.12–3.13, PyTorch 2.x, `pyiqa` 0.1.16, `insightface` (buffalo_l),
 `easyocr`, `paddleocr` 3.7.0 with `paddlepaddle` 3.2.2, `spandrel`, `transformers`. See
 `requirements.txt` and `logs/goal3_models.json`, `logs/goal4_models.json` for the exact model files.
+The full environment of the NB10 run is in `logs/pip_freeze_nb10.txt`; it is newer than the environment of the
+main study (for example `pyiqa` 0.1.17 instead of 0.1.16).
+
+### Notes on the NB10 run
+
+- **ArcFace provider.** All ArcFace embeddings of the study were computed with ONNX Runtime's CPU provider.
+  In the NB10 run the CUDA provider was not available either, so the row "CUDA vs CPU provider" in
+  `nb10_fallbacks.csv` compares CPU with CPU and is **not** evidence about GPU results.
+- **NPR detector.** The source file of NPR could not be downloaded during the NB10 run, so NPR scores are missing for
+  the two fine-tuned models (`realesrgan_ftl1`, `realesrgan_ftid`). Running the notebook again computes them.
 
 ## Datasets
 
@@ -89,11 +103,14 @@ they are restored automatically from the dataset's own annotation files when NB8
 | `results/main/final_*.csv` | the summary tables used in the paper (main table, τ, ρ, hypothesis verdicts) |
 | `results/robustness_nb8/supp_*.csv` | robustness summaries (recognisers, readers, quality, τ, ρ, severity) |
 | `results/revision_nb9/nb9_*.csv` | revision results: faces, threshold calibration, fake detectors, OCR, quality, seeds |
+| `results/revision_nb10/nb10_*.csv` | second revision: task-aware baseline and paired tests, detector calibration on restored images, gate transfer, hashes, power |
+| `results/revision_nb10/plate_width_height_match.csv` | plates matched on width and height (39 pairs, 200 random matchings) |
 
 Method keys used in the files: `bicubic`, `realesrgan`, `swinir`, `resshift`, `mambair`, `lanczos`,
 `bicubic_usm`, `nlm_usm`, `realesrnet`, `swinir_l`, `swinir_psnr` (SwinIR-M, L1), `mambair_classic`
 (bicubic-trained), `resshift_s15`, `resshift_seed1`, `resshift_seed2`, `gfpgan`, `codeformer_w05`,
-`codeformer_w09`, and `hr` (clean ground truth).
+`codeformer_w09`, `realesrgan_ftl1` (fine-tuned, L1 only), `realesrgan_ftid` (fine-tuned, L1 + identity loss),
+and `hr` (clean ground truth).
 
 ## Citation
 

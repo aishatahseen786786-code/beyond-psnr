@@ -22,8 +22,8 @@ authors:
   - family-names: "Kim"
     given-names: "Byung-Seo"
     affiliation: "Department of Software and Communications Engineering, Hongik University, Sejong, South Korea"
-version: "1.0.0"
-date-released: "2026-12-19"
+version: "1.1.0"
+date-released: "2026-12-25"
 license: MIT
 keywords:
   - image restoration

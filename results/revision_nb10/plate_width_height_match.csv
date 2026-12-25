@@ -1,0 +1,17 @@
+reader,subset,method,n,bicubic,gain_mean,gain_min,gain_max
+easyocr,plate_real,mambair,39,25.2,25.4,18.8,33.3
+easyocr,plate_real,realesrgan,39,25.2,14.6,6.4,22.6
+easyocr,plate_real,resshift,39,25.2,12.9,6.8,19.7
+easyocr,plate_real,swinir,39,25.2,11.5,3.0,19.2
+easyocr,plate_syn,mambair,39,65.2,3.2,-4.3,9.8
+easyocr,plate_syn,realesrgan,39,65.2,8.3,3.4,12.8
+easyocr,plate_syn,resshift,39,65.2,3.2,-1.3,8.1
+easyocr,plate_syn,swinir,39,65.2,5.2,-0.0,10.3
+paddle_rec,plate_real,mambair,39,78.4,0.9,-5.1,6.4
+paddle_rec,plate_real,realesrgan,39,78.4,-7.7,-13.7,-1.3
+paddle_rec,plate_real,resshift,39,78.4,-3.8,-9.0,1.7
+paddle_rec,plate_real,swinir,39,78.4,-8.6,-15.8,-2.6
+paddle_rec,plate_syn,mambair,39,96.0,0.2,-1.3,1.3
+paddle_rec,plate_syn,realesrgan,39,96.0,-0.2,-1.3,1.3
+paddle_rec,plate_syn,resshift,39,96.0,-0.5,-2.1,0.4
+paddle_rec,plate_syn,swinir,39,96.0,-0.6,-3.0,0.4

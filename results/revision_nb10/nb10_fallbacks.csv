@@ -1,0 +1,4 @@
+check,n,providers,metric,min,mean,note
+ArcFace R50: CUDA vs CPU provider,256,CPUExecutionProvider vs CPUExecutionProvider,cosine between embeddings,0.9999997615814209,1.0,verification decisions identical
+MambaIR scan: Triton vs chunked PyTorch,32,triton vs pytorch-chunked,max abs pixel difference (0-255) / PSNR dB,1.0,68.57513303201361,self-test rel. error < 1e-4; chunk=32
+CLIP-IQA on TinyFace (x4 outputs),2063,pyiqa clipiqa,images without a score,131.0,1.0,"no score iff restored short side < 32 px (input short side < 8 px): missing max short side 28, scored min short side 32 | 28x28 test: RuntimeError: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small"
