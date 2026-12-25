@@ -1,9 +1,9 @@
 {
   "title": "Beyond PSNR: code, manifests and results",
-  "description": "Code (nine Google Colab notebooks), sampling manifests with logged degradation parameters, and per-image results for the paper 'Beyond PSNR: Task Utility and Forensic Trust of Image Restoration in Surveillance Imagery' (Computers, Materials & Continua, manuscript CMC-2026-084949). The benchmark compares four real-world super-resolution restorers with bicubic interpolation on natively and synthetically degraded faces and licence plates, and scores every output for image quality, downstream utility and forensic trust. No dataset images are included.",
+  "description": "Code (ten Google Colab notebooks), sampling manifests with logged degradation parameters, and per-image results for the paper 'Beyond PSNR: Task Utility and Forensic Trust of Image Restoration in Surveillance Imagery' (Computers, Materials & Continua, manuscript CMC-2026-084949). The benchmark compares four real-world super-resolution restorers with bicubic interpolation on natively and synthetically degraded faces and licence plates, and scores every output for image quality, downstream utility and forensic trust. No dataset images are included.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Tahseen, Aisha",
